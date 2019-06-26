@@ -5,7 +5,7 @@ The first thing you need to do is setup your hunt. The `[1] : Setup your IOCs hu
 
 There are four (4) settings that are required no matter what type of investigation you are trying to perform. You guessed it, the first four available settings.
 
-### `[1] : Set local TrustedHosts file` 
+## [1] : Set local TrustedHosts file
 This option allows you to modify the contents of the PowerShell WSMan:\localhost\Client\TrustedHosts file which is part of the Windows process to enable remote management of computers through WinRM (Windows Remote Management). You can pass a single entry at a time or a comma separated line of entries, if needed. The framework will only append values passed in, not completely overwrite the TrustedHosts file.
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_trustedhosts.PNG)
@@ -20,17 +20,17 @@ You can clear the contents of the TrustedHosts file at anytime using the followi
 Clear-Item WSMan:\localhost\Client\TrustedHosts -Force
 ```
 
-### `[2] : Set local results output directory` 
+## [2] : Set local results output directory
 This option allows you to specify a directory for all investigation results to be placed. If the directory passed in does not exist, the framework will create it for you.
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_output.PNG)
 
-### `[3] : Set remote credentials` 
+## [3] : Set remote credentials
 This option allows you to specify a set of credentials (currently a username and password) able to access the remote hosts.
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_remote_credentials.PNG)
 
-### `[4] : Set remote hosts` 
+## [4] : Set remote hosts
 This option allows you to specify a file containing IPv4 addresses of hosts you wish to investigate. This file can be created manually by the user or automatically by using the frameworks built in simple ping scanning capabilities, more on that later.
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_remote_hosts.PNG)
