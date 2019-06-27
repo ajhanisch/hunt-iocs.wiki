@@ -5,3 +5,5 @@
 1. [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu)
 ### |- Hunting
 1. [Hunt Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Hunt-Menu)
+### |- Baselining
+1. [Baseline Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Baseline-Menu)
