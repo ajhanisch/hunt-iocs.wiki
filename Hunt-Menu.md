@@ -1,5 +1,5 @@
 # Hunting 101
-Once you have gone through the [setup menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu), you are ready to begin your hunt. The `[2] : Hunt for IOCs` option from the main menu will bring you to the hunt menu. Every investigation within this menu will output a single .csv file containing the results of all remote hosts for each investigation performed. Examples of proper input for each investigation task can be found [here](https://github.com/ajhanisch/hunt-iocs/tree/master/iocs).
+Once you have gone through the [setup menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu), you are ready to begin your hunt. The `[2] : Hunt Menu` option from the main menu will bring you to the hunt menu. Every investigation within this menu will output a single .csv file containing the results of all remote hosts for each investigation performed. Examples of proper input for each investigation task can be found [here](https://github.com/ajhanisch/hunt-iocs/tree/master/iocs).
 
 ### Hunt Menu
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/menu_hunt.PNG)
