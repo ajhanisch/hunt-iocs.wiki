@@ -27,7 +27,9 @@ This option allows you to specify a directory for all investigation results to b
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_output.PNG)
 
 ## [3] : Set remote credentials
-This option allows you to specify a set of credentials (currently a username and password) able to access the remote hosts. **Ensure the credentials you set have administrative access to the remote machines.**
+This option allows you to specify a set of credentials (currently a username and password) able to access the remote hosts. 
+
+**Ensure the credentials you set have administrative access to the remote machines.**
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_remote_credentials.PNG)
 
