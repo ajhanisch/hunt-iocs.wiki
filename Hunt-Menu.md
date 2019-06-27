@@ -56,3 +56,15 @@ Get-ScheduledTask
 
 ## [9] : Download discovered file based IOCs
 This option allows you to collect/aggregate the files found during a file hunt. Within the output directory, each host with files to download will have its own folder, inside each hosts folder will be any/all files found on that host.
+
+## [10] : Investigate service based IOCs
+This option allows you to look for service names matching any of the [setup menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `service based IOCs`. **The framework is currently limited to utilizing the following cmdlet. Additional functionality will be added as development continues.**
+```powershell
+Get-Service
+```
+
+## [11] : Investigate process based IOCs
+This option allows you to look for process names matching any of the [setup menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `process based IOCs`. **The framework is currently limited to utilizing the following cmdlet. Additional functionality will be added as development continues.**
+```powershell
+Get-Process
+```
