@@ -27,12 +27,12 @@ This option allows you to specify a directory for all investigation results to b
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_output.PNG)
 
 ## [3] : Set remote credentials
-This option allows you to specify a set of credentials (currently a username and password) able to access the remote hosts.
+This option allows you to specify a set of credentials (currently a username and password) able to access the remote hosts. **Ensure the credentials you set have administrative access to the remote machines.**
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_remote_credentials.PNG)
 
 ## [4] : Set remote hosts
-This option allows you to specify a file containing IPv4 addresses of hosts you wish to investigate. This file can be created manually by the user or automatically by using the frameworks built in simple ping scanning capabilities, more on that later.
+This option allows you to specify a file containing IPv4 addresses of hosts you wish to investigate. This file can be created manually by the user or automatically by using the frameworks built in simple ping scanning capabilities, more on this capability [here](https://github.com/ajhanisch/hunt-iocs/wiki/Hunt-Menu#1--determine-live-hosts-on-network).
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_remote_hosts.PNG)
 
