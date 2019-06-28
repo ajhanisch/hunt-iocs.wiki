@@ -2,7 +2,7 @@ This option allows you to specify a directory for all investigation results to b
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_output.PNG)
 
-The directory structure created looks like the following.
+The directory structure following an investigation looks like the following.
 
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/setup_output_structure.PNG)
 
