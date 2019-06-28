@@ -1,4 +1,4 @@
-This option allows you to look for scheduled tasks matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[11] Set scheduled task based IOCs`. 
+This option allows you to look for scheduled tasks matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured [Scheduled Task Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Set-Scheduled-Tasks-Based-IOCs). 
 
 **The framework is currently limited to utilizing the following cmdlet. Additional functionality will be added as development continues.**
 ```powershell
