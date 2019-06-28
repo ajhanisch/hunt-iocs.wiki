@@ -1,4 +1,4 @@
-This option allows you to look for users matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[9] Setup user based IOCs`. 
+This option allows you to look for users matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured [User Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Set-User-Based-IOCs). 
 
 **The framework is currently limited to utilizing the following cmdlet. Additional functionality will be added as development continues.**
 ```powershell
