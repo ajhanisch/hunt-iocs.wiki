@@ -1,4 +1,4 @@
-This option allows you to look for established IPv4 connections matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[4] Investigate ip based IOCs`. 
+This option allows you to look for established IPv4 connections matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[7] Investigate ip based IOCs`. 
 
 **The framework is currently limited to utilizing the following cmdlet. Additional functionality will be added as development continues.**
 ```powershell
