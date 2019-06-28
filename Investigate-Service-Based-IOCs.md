@@ -1,4 +1,4 @@
-This option allows you to look for service names matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[11] Set service based IOCs`. 
+This option allows you to look for service names matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured [Service Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Set-Service-Based-IOCs). 
 
 **The framework is currently limited to utilizing the following cmdlet. Additional functionality will be added as development continues.**
 ```powershell
