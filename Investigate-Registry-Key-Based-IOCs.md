@@ -1,4 +1,4 @@
-This option allows you to look for registry key names or values matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[5] : Set registry key based IOCs`. 
+This option allows you to look for registry key names or values matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured [Registry Key Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Set-Registry-Key-Based-IOCs). 
 
 **The framework is currently limited to looking in to the following registry paths. Additional functionality will be added as development continues.**
 
