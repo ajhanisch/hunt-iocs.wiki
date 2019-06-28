@@ -11,8 +11,5 @@ All responding host IPv4 addresses are appended to a *live_hosts.txt* file withi
 ### Ping Scan In Progress
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/live_hosts_in_progress.PNG)
 
-### Ping Scan Results
-![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/live_hosts_results.PNG)
-
 ### Ping Scan Output
 ![](https://github.com/ajhanisch/hunt-iocs/blob/master/images/live_hosts_output.PNG)
