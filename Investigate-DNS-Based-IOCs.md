@@ -1,4 +1,4 @@
-This option allows you to look for DNS resolution entries matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[6] Set dns based IOCs`. 
+This option allows you to look for DNS resolution entries matching any of the [Setup Menu](https://github.com/ajhanisch/hunt-iocs/wiki/Setup-Menu) configured `[3] Set dns based IOCs`. 
 
 **The framework is currently limited to utilizing the following cmdlet. Additional functionality will be added as development continues.**
 ```powershell
