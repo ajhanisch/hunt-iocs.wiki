@@ -21,6 +21,7 @@
 1. [Determine Live Hosts](https://github.com/ajhanisch/hunt-iocs/wiki/Determine-Live-Hosts)
 1. [Investigate Registry Key Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Investigate-Registry-Key-Based-IOCs)
 1. [Investigate DNS Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Investigate-DNS-Based-IOCs)
+1. [Investigate IP Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Investigate-IP-Based-IOCs)
 1. [Investigate File Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Investigate-File-Based-IOCs)
 1. [Investigate User Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Investigate-User-Based-IOCs)
 1. [Investigate Host File Based IOCs](https://github.com/ajhanisch/hunt-iocs/wiki/Investigate-Hosts-File-Based-IOCs)
