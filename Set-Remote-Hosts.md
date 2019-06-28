@@ -4,3 +4,4 @@ This option allows you to specify a file containing IPv4 addresses of hosts you 
 
 - Not all machines will respond to ping, so if you know the IP address and it is not responding, simply add the IP to the *live_hosts.txt* file manually
 - The *live_hosts.txt* file expected by the framework (created automatically or manually) is a simple line separated file containing the IP addresses you wish to investigate
+- Example of expected input [here](https://github.com/ajhanisch/hunt-iocs/blob/master/live_hosts.txt).
